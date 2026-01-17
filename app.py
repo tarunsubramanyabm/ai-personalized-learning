@@ -12,7 +12,7 @@ st.title("AI-Based Personalized Learning System")
 # --------------------------------------------------
 # LLM Setup
 # --------------------------------------------------
-genai.configure(api_key="AIzaSyCttWInB9zCRaF_Bmla83gBSS0VIUNYvR4")
+genai.configure(api_key="your_api_key")
 model = genai.GenerativeModel("models/gemini-flash-latest")
 
 def call_llm(prompt):
